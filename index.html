@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jackie McNally | Websites, apps and business systems</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%231414f0' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M4 1h2v4H4zM2 5h3v2H2z'/%3E%3Cpath fill='%23ff5a1f' d='M1 4h1v2H1z'/%3E%3C/svg%3E">
+<meta name="description" content="Jackie McNally builds websites, apps, booking systems, online shops and business dashboards that work as one system.">
+<link rel="canonical" href="https://jackiemcnally.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://jackiemcnally.com/">
+<meta property="og:title" content="Jackie McNally builds the system your business runs on">
+<meta property="og:description" content="Websites, apps, bookings, payments and dashboards, wired together so one sale updates everything.">
+<meta property="og:image" content="https://jackiemcnally.com/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Anybody;src:url(fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--blue:#1414f0;--night:#07071f;--hot:#ff5a1f;--ice:#eef0ff;--ground:var(--blue);--pad:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blue);color:#fff;font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anybody,Impact,sans-serif;line-height:1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(34px,5vw,76px);font-weight:850;font-stretch:112%}
+p{margin:0;max-width:56ch}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border:0;border-radius:4px;background:var(--hot);color:#07071f;font:700 17px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{background:#fff}.btn:active{transform:translateY(2px)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.line:hover{background:#fff;color:var(--blue)}
+:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.solid{position:relative;z-index:1;opacity:.999} /* .999 stops Chrome skipping the wall behind a partly covering section */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#wall{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;z-index:-1;display:block}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:20;background:#fff;color:#000;padding:12px}
+header{position:fixed;z-index:10;opacity:.999;inset:0 0 auto;display:flex;align-items:center;gap:28px;padding:14px var(--pad);transition:color .25s,transform .35s}header.away:not(:focus-within){transform:translateY(-100%)}
+header.ink{color:var(--night)}header.ink :focus-visible{outline-color:var(--night)}
+header .me{font:850 21px Anybody,sans-serif;font-stretch:112%;text-decoration:none;margin-right:auto;white-space:nowrap}
+header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:600;padding:10px 0}header nav a:hover{text-decoration:underline}
+#lang{background:none;border:0;color:inherit;font:600 17px "Instrument Sans",sans-serif;cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:760px){header nav a:not(:last-child){display:none}header{gap:16px}header .me{font-size:18px}}@media(max-width:380px){header .me{font-size:16px}header nav a,#lang{font-size:15px}}@media(min-width:901px) and (max-width:1240px){#top>p{max-width:34ch!important}}
+#top{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:96px var(--pad) 40px}
+h1{font-size:clamp(42px,5.2vw,104px);font-weight:900;font-stretch:112%;line-height:.94}
+h1 .ln{display:block;white-space:nowrap}h1 .ln i{font-style:normal;display:inline-block}
+#top>p{font-size:clamp(17px,1.35vw,21px);max-width:44ch;margin:26px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:14px}
+#run{list-style:none;display:grid;grid-template-columns:repeat(2,max-content);gap:10px 34px;margin:44px 0 0;padding:0}
+#run li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;opacity:.72;transition:opacity .3s}
+#run li::before{content:"";width:13px;height:13px;box-shadow:inset 0 0 0 2px currentColor;transition:background .2s,transform .35s}
+#run li.on{opacity:1}#run li.on::before{background:var(--hot);box-shadow:none;transform:rotate(180deg) scale(1.25)}
+@media(max-width:900px){#top{justify-content:flex-end;padding-top:max(36svh,262px);padding-bottom:20px}h1{font-size:clamp(34px,10.6vw,84px)}#top>p{margin:14px 0 18px}#run{margin-top:18px;grid-template-columns:1fr 1fr;gap:8px 14px}#run li{font-size:15px;align-items:flex-start;line-height:1.3}#run li::before{flex:none;margin-top:3px}}
+</style>
+<a class="skip" href="#work" data-es="Saltar al trabajo">Skip to the work</a>
+<canvas id="wall" aria-hidden="true"></canvas>
+<header id="bar">
+  <a class="me" href="#top">Jackie McNally</a>
+  <nav aria-label="Main">
+    <a href="#build" data-es="Qué construyo">What I build</a>
+    <a href="#work" data-es="Trabajo">Work</a>
+    <a href="#about" data-es="Sobre mí">About</a>
+    <a href="#start" data-es="Contacto">Contact</a>
+  </nav>
+  <button id="lang" lang="es" aria-label="Ver en español">Español</button>
+</header>
+
+<main>
+<section id="top" data-scene="system">
+  <h1 id="h1" aria-label="I build the system your business runs on">I build the system your business runs on</h1>
+  <p data-es="Webs, apps, reservas, pagos y paneles de control, conectados para que una venta lo actualice todo. Hechos por alguien que también tiene sus propios negocios.">Websites, apps, bookings, payments and dashboards, wired together so one sale updates everything. Built by someone who runs businesses too.</p>
+  <div class="acts">
+    <a class="btn" href="#start" data-es="Empezar un proyecto">Start a project</a>
+    <button class="btn line" id="send" data-es="Enviar una reserva de prueba">Send a booking through it</button>
+  </div>
+  <ol id="run" aria-live="polite">
+    <li data-es="Reserva en la web">Booked on the website</li>
+    <li data-es="Hueco ocupado">Slot taken in the calendar</li>
+    <li data-es="Señal pagada">Deposit paid</li>
+    <li data-es="Panel actualizado">Dashboard updated</li>
+    <li data-es="La app te avisa">App lets you know</li>
+  </ol>
+</section>
+
+<style>
+.ch{min-height:125vh;display:flex;align-items:center;padding:12vh var(--pad)}
+.ch>div{width:min(41%,600px)}.ch.r{justify-content:flex-end}
+.ch h2{margin-bottom:22px}.ch p{font-size:clamp(17px,1.35vw,20px)}.ch p+p{margin-top:14px}
+@media(max-width:900px){.ch{min-height:120svh;align-items:flex-end;padding-bottom:7vh}.ch>div{width:100%;background:var(--blue);padding:22px 0 26px;box-shadow:0 0 0 100vmax var(--blue);clip-path:inset(0 -100vmax)}}
+</style>
+<div id="build">
+  <section class="ch" data-scene="website"><div>
+    <h2 data-es="Una web que consigue la llamada">A website that gets the call</h2>
+    <p data-es="Textos claros, diseño cuidado y una web que funciona igual de bien en el móvil. Fácil para tus clientes y fácil de mantener al día para ti.">Clear copy, thoughtful design and a site that works just as well on a phone. Easy for customers to use and easy for you to keep up to date.</p>
+  </div></section>
+  <section class="ch r" data-scene="booking"><div>
+    <h2 data-es="Reservas sin llamadas perdidas">Bookings without the phone tag</h2>
+    <p data-es="Tus clientes ven lo que hay libre, eligen hora y pagan al reservar. Tú gestionas todas las reservas en un solo sitio.">Customers see what's available, choose a time and pay when they book. You manage every booking in one place.</p>
+  </div></section>
+  <section class="ch" data-scene="payment"><div>
+    <h2 data-es="Cobra antes de que lleguen">Paid before they arrive</h2>
+    <p data-es="Tiendas, señales y cobros, conectados como es debido. Tus clientes pagan sin salir de tu web y cada pago aparece en tu panel.">Shops, deposits and checkouts, connected properly. Customers pay without leaving your site, and every payment shows up on your dashboard.</p>
+  </div></section>
+  <section class="ch r" data-scene="dashboard"><div>
+    <h2 data-es="Todo el negocio en una pantalla">The whole business on one screen</h2>
+    <p data-es="Clientes, cifras y el día a día, organizado según cómo trabajas, con el acceso justo para cada persona. Menos perseguir información.">Customers, figures and day-to-day admin, built around how you work, with the right access for each person. Less chasing information.</p>
+  </div></section>
+  <section class="ch" data-scene="app"><div>
+    <h2 data-es="Una app cuando la web se queda corta">An app when a website isn't enough</h2>
+    <p data-es="Para el equipo, los socios o los clientes que la necesitan cada día. Comparte las mismas reservas, pagos y clientes que todo lo demás, así que nada se escribe dos veces.">For the staff, members or regulars who need it every day. It shares the same bookings, payments and customers as everything else, so nothing gets typed twice.</p>
+  </div></section>
+</div>
+
+<style>
+.case{position:sticky;top:0;min-height:100vh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:5vw;align-items:center;padding:96px var(--pad) 56px;background:var(--bg);color:var(--fg);overflow:clip}
+.case h2{font-size:clamp(32px,3.25vw,58px);margin-bottom:18px}
+.case p{font-size:18px}.case blockquote{margin:28px 0 0;padding:0;font-size:18px;line-height:1.5;max-width:52ch}
+.case blockquote footer{margin-top:12px;font-weight:700}
+.case .go{display:inline-block;margin-top:28px;font-weight:700;font-size:18px;padding:8px 0}
+.shot{perspective:1500px;margin-right:calc(var(--pad)*-1.7)}
+.shot img{display:block;width:100%;height:auto;border-radius:8px;transform-origin:20% 50%;transform:rotateY(calc(var(--t,0)*-34deg)) rotateX(calc(var(--t,0)*9deg)) translateZ(calc(var(--t,0)*-160px));box-shadow:0 40px 90px rgb(0 0 0/.42);will-change:transform}
+@media(max-width:900px){.case{position:relative;grid-template-columns:minmax(0,1fr);min-height:0;gap:34px;padding-block:76px}.shot{order:-1;margin-right:calc(var(--pad)*-2)}}
+@media(max-height:760px){.case{position:relative}}
+</style>
+<div id="work" class="solid">
+  <article class="case" style="--bg:#2b0409;--fg:#f8e6c4">
+    <div>
+      <h2>Mad House Darts NI</h2>
+      <p data-es="Web, reservas, sistema de recepción y panel central para un local de dardos con 30 carriles en Bangor, Irlanda del Norte.">Website, bookings, a front-desk system and a central dashboard for a 30-lane darts venue in Bangor, Northern Ireland.</p>
+      <blockquote><span data-es="«Jackie es mucho más que la persona que hizo nuestra web. Nos ha ayudado a crear sistemas que hacen el negocio más organizado, más eficiente y mucho más fácil de gestionar.»">“Jackie has become much more than just the person who built our website. He's helped us create systems that are making the business more organised, more efficient and much easier to manage.”</span><footer data-es="Ryan, propietario">Ryan, owner</footer></blockquote>
+      <a class="go" href="https://madhousedartsni.co.uk/">madhousedartsni.co.uk</a>
+    </div>
+    <div class="shot"><img src="img/madhouse.jpg" width="1373" height="868" alt="Mad House Darts NI homepage, with a wall of darts behind the headline"></div>
+  </article>
+  <article class="case" style="--bg:#00625d;--fg:#fff">
+    <div>
+      <h2>Mini Me Childrenswear</h2>
+      <p data-es="Tienda online con pagos y un panel de gestión. La dueña añade productos y lleva la web ella misma.">An online shop with payments and an admin hub. The owner adds products and runs the site herself.</p>
+      <blockquote><span data-es="«Todavía no me creo lo rápida que es, sobre todo con la cantidad de productos que tengo. Lo mejor para mí es, sin duda, el panel de gestión.»">“I still can't believe how quick it is, especially with the amount of products I've got on there. The best part for me is definitely the admin hub.”</span><footer data-es="Kirsty, propietaria">Kirsty, owner</footer></blockquote>
+      <a class="go" href="https://minimechildrenswear.com/">minimechildrenswear.com</a>
+    </div>
+    <div class="shot"><img src="img/minime.jpg" width="1373" height="868" alt="Mini Me Childrenswear homepage showing an end of season sale"></div>
+  </article>
+  <article class="case" style="--bg:#2a1259;--fg:#fff">
+    <div>
+      <h2>Werewolf Fitness</h2>
+      <p data-es="Web para una entrenadora personal en Lisburn. Entrenamiento, masaje deportivo y paquetes, con las reservas conectadas a su plataforma de coaching.">A site for a personal trainer in Lisburn. Training, sports massage and packages, with bookings linked straight into her coaching platform.</p>
+      <blockquote><span data-es="«Entendió de verdad lo que quería para Werewolf Fitness y lo unió todo de maravilla.»">“He really understood what I wanted for Werewolf Fitness and brought it all together beautifully.”</span><footer data-es="Monica, propietaria">Monica, owner</footer></blockquote>
+      <a class="go" href="https://werewolffitness.net/">werewolffitness.net</a>
+    </div>
+    <div class="shot"><img src="img/werewolf.jpg" width="1373" height="868" alt="Werewolf Fitness homepage with the headline Unleash Your Potential over a neon-lit gym"></div>
+  </article>
+  <article class="case" style="--bg:#0a0c18;--fg:#fff">
+    <div>
+      <h2>MunuPay</h2>
+      <p data-es="Web para una empresa de pagos y, detrás, una plataforma con accesos para el equipo, un calendario compartido y mensajería integrada. Un solo sitio para organizar el día a día.">A payments company's website, and behind it a platform with staff logins, a shared calendar and built-in messaging. One place to keep the day-to-day work organised.</p>
+      <a class="go" href="https://www.munupay.com/">munupay.com</a>
+    </div>
+    <div class="shot"><img src="img/munupay.jpg" width="1373" height="868" alt="MunuPay homepage with the headline Smarter Payments, Simpler Commerce, Real Support"></div>
+  </article>
+</div>
+
+<style>
+#said{background:var(--ice);color:var(--night);padding:clamp(80px,11vw,170px) var(--pad)}
+#said :focus-visible{outline-color:var(--night)}
+.qs blockquote{margin:0}.qs p{font:700 clamp(25px,4.1vw,66px)/1.1 Anybody,sans-serif;font-stretch:96%;letter-spacing:-.01em;max-width:none}
+.qs footer{margin-top:22px;font-weight:600}
+#how{list-style:none;margin:clamp(80px,10vw,150px) 0 0;padding:0}
+#how li{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:5vw;align-items:end;padding:20px 0 24px;border-top:3px solid var(--night)}
+#how h3{font-size:clamp(50px,8.4vw,140px);font-weight:900;line-height:.86;white-space:nowrap}
+#how li:nth-child(1) h3{font-stretch:62%;font-weight:600}#how li:nth-child(2) h3{font-stretch:100%;font-weight:800}#how li:nth-child(3) h3{font-stretch:150%;color:var(--blue)}
+@media(max-width:900px){#how li{grid-template-columns:minmax(0,1fr)}#how li{gap:16px}#how li:nth-child(3) h3{font-size:clamp(40px,13vw,110px)}}
+</style>
+<section id="said" class="solid">
+  <div class="qs">
+    <blockquote><p data-es="«Lo único que tengo que hacer es mirar el móvil cuando entra una consulta, y todo lo demás funciona solo.»">“All I really need to do is check my phone when an enquiry comes in and everything else just works in the background.”</p><footer>David, Home of Blinds</footer></blockquote>
+  </div>
+  <ol id="how">
+    <li><h3 data-es="Hablar">Talk</h3><p data-es="Hablamos de tu idea, para quién es y qué tiene que hacer. Te explico el alcance y el precio antes de empezar.">We talk about your idea, who it's for and what it needs to do. I explain the scope and cost before we start.</p></li>
+    <li><h3 data-es="Construir">Build</h3><p data-es="La diseño y la construyo. Ves el trabajo mientras toma forma, para decidir juntos.">I design and build it. You see the work as it takes shape, so we can make decisions together.</p></li>
+    <li><h3 data-es="Lanzar">Launch</h3><p data-es="Probamos todo el recorrido, lo publicamos y me aseguro de que sepas usarlo.">We test the whole journey, put it live and make sure you know how to use it.</p></li>
+  </ol>
+</section>
+
+<style>
+#about{min-height:135vh;display:flex;align-items:center;padding:14vh var(--pad)}
+#about>div{width:min(42%,600px)}
+#about h2{margin-bottom:24px}#about p{font-size:clamp(17px,1.35vw,20px)}#about p+p{margin-top:16px}
+#about dl{margin:34px 0 0;display:grid;gap:16px}#about dt{font:800 21px/1.15 Anybody,sans-serif}#about dd{margin:4px 0 0}
+@media(max-width:900px){#about{min-height:0;padding:min(104vw,66svh) var(--pad) 12vh}#about>div{width:100%;background:var(--night);box-shadow:0 0 0 100vmax var(--night);clip-path:inset(0 -100vmax);padding-top:20px}}
+</style>
+<section id="about" data-scene="portrait"><div>
+  <h2 data-es="Soy Jackie. Yo también tengo negocios.">I'm Jackie. I run businesses too.</h2>
+  <p data-es="Llevo años creando webs y sistemas para clientes, y dirijo mis propias empresas, así que sé lo que es estar a tu lado de la mesa. Me respalda un pequeño equipo de especialistas de confianza.">I've been building websites and systems for clients for years, and I run my own companies, so I know what it's like on your side of the table. A small team of trusted specialists stands behind me.</p>
+  <p data-es="Cuéntame lo que quieres, aunque sea una idea a medias, y resolvemos el resto. Ese es nuestro trabajo, no el tuyo.">Tell me what you want, even if it's just a rough idea, and we'll work out the rest. That's our job, not yours.</p>
+  <dl>
+    <div><dt data-es="Simple">Keep it simple</dt><dd data-es="Construir lo que necesitas. Dejar fuera lo que no.">Build what you need. Leave out what you don't.</dd></div>
+    <div><dt data-es="Decir lo que pienso">Say what I think</dt><dd data-es="Respuestas claras y consejos honestos desde la primera conversación.">Straight answers and honest advice, from the first conversation.</dd></div>
+    <div><dt data-es="Cuidar el acabado">Care about the finish</dt><dd data-es="Los pequeños detalles importan. Tiene que sentirse bien y funcionar.">The small details matter. It should feel right and work properly.</dd></div>
+  </dl>
+</div></section>
+
+<style>
+#start{color:var(--night);min-height:120vh;display:flex;align-items:center;justify-content:flex-end;padding:16vh var(--pad) 10vh}
+#start :focus-visible,footer.end :focus-visible{outline-color:var(--night)}
+#start>div{width:min(46%,640px)}#start h2{font-size:clamp(32px,3.5vw,58px);margin-bottom:26px}
+form{display:grid;gap:16px;background:#fff;padding:clamp(20px,2.4vw,34px);border-radius:8px}
+label{display:grid;gap:6px;font-weight:600}
+input,textarea{width:100%;font:17px/1.4 "Instrument Sans",sans-serif;color:var(--night);background:var(--ice);border:2px solid transparent;border-radius:4px;padding:13px 14px}
+input:focus,textarea:focus{outline:0;border-color:var(--blue);background:#fff}
+textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--blue);color:#fff;justify-content:center}form .btn:hover{background:var(--night)}
+#out{display:grid;gap:12px;font-weight:600}#out:empty{display:none}#out a{font-weight:700}
+#start .or{margin-top:18px;font-weight:600}
+footer.end{position:relative;color:var(--night);display:flex;flex-wrap:wrap;gap:8px 28px;padding:22px var(--pad) 30px;font-weight:600}
+footer.end span{margin-right:auto}
+@media(max-width:900px){#start{min-height:0;padding:min(84vw,56svh) var(--pad) 40px}#start>div{width:100%;background:var(--hot);box-shadow:0 0 0 100vmax var(--hot);clip-path:inset(0 -100vmax);padding-top:20px}}
+</style>
+<section id="start" data-scene="yes" data-ink><div>
+  <h2 data-es="¿Tienes una idea? La respuesta suele ser sí.">Got an idea? The answer is usually yes.</h2>
+  <form id="form">
+    <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
+    <label><span data-es="Nombre">Name</span><input id="f-name" name="name" autocomplete="name" required></label>
+    <label><span data-es="Correo electrónico">Email</span><input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    <label><span data-es="¿Qué quieres construir?">What do you want to build?</span><textarea id="f-idea" name="idea" required></textarea></label>
+    <button class="btn" data-es="Escribir a Jackie">Write to Jackie</button>
+    <div id="out" role="status"></div>
+  </form>
+  <p class="or"><span data-es="O escribe a">Or email</span> <a href="mailto:hello@jackiemcnally.com">hello@jackiemcnally.com</a></p>
+</div></section>
+</main>
+<footer class="end" data-ink><span>© 2026 Jackie McNally</span><a href="/privacy" data-es="Privacidad">Privacy</a><a href="/terms" data-es="Condiciones">Terms</a></footer>
+
+<script src="face.js"></script>
+<script src="wall.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
