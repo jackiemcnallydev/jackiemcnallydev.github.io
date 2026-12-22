@@ -24,7 +24,7 @@ for (const k in S) for (const c of ['bg', 'low', 'high', 'hot']) S[k][c] = hex(S
 const NIGHT = hex('#07071f');
 
 /* ---------- language ---------- */
-const LINES = { en: ['I build the', 'system your', 'business', 'runs on'], es: ['Construyo', 'el sistema', 'que mueve', 'tu negocio'] };
+const LINES = { en: ['I build the', 'system your', 'business', 'runs on'], es: ['Construyo', 'el sistema', 'con el que', 'funciona', 'tu negocio'] };
 let lang = 'en', letters = [];
 const setLang = l => {
   lang = l; document.documentElement.lang = l;
@@ -75,7 +75,7 @@ $('#send').onclick = () => { pulse = still ? 1.2 : -.08; running = !still; if (i
 
 /* ---------- frame ---------- */
 const scenes = $$('[data-scene]').map(el => ({ el, ...S[el.dataset.scene], name: el.dataset.scene }));
-const solids = $$('.solid'), shots = $$('.shot img'), bar = $('#bar'), cv = $('#wall');
+const solids = $$('.solid'), shots = $$('.rig'), bar = $('#bar'), cv = $('#wall');
 let shownY = scrollY, wall = null, ptr = [9, 9], ptrTo = [9, 9], born = 0, last = 0, pos = 0, vel = 0, lastY = scrollY, slow = 0, warp = 0;
 addEventListener('pointermove', e => { ptrTo = [e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2]; if (ptr[0] > 5) ptr = [...ptrTo]; }, { passive: true });
 document.documentElement.addEventListener('pointerleave', () => ptrTo = [9, 9]);
@@ -99,7 +99,7 @@ function frame(now) {
   if (Math.abs(y - shownY) > 8) { bar.classList.toggle('away', y > shownY && y > 80); shownY = y; }
   const under = document.elementsFromPoint(innerWidth / 2, 34).find(e => !bar.contains(e) && e !== bar);
   bar.classList.toggle('ink', !!under?.closest('#said,[data-ink]'));
-  const panel = under?.closest('.case,#said');
+  const panel = under?.closest('.case,.band,#said');
   bar.style.background = y < 40 ? '' : panel ? getComputedStyle(panel).backgroundColor : `rgb(${ground.map(v => v * 255 | 0)})`;
 
   shots.forEach(s => { const r = s.parentNode.getBoundingClientRect(); s.style.setProperty('--t', still ? 0 : ease(clamp((r.top + r.height * .5 - vh * .52) / (vh * .75))).toFixed(3)); });
