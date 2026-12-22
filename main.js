@@ -10,7 +10,7 @@ const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
 /* ---------- scenes: where the wall stands and what it wears ---------- */
 const blue = { bg: '#1414f0', low: '#2020ff', high: '#f4f6ff', hot: '#ff5a1f' };
 const S = {
-  system:    { ...blue, wide: [6, .1, 0, .84], tall: [.1, 3.55, 0, .32], rot: [-.32, -.5, .06] },
+  system:    { ...blue, wide: [6, .1, 0, .84], tall: [.1, 3.95, 0, .25], rot: [-.32, -.5, .06] },
   website:   { ...blue, wide: [4.6, 0, 0, .86], tall: [0, 2.7, 0, .48], rot: [-.2, -.46, .02] },
   booking:   { ...blue, wide: [-4.6, 0, 0, .86], tall: [0, 2.7, 0, .48], rot: [-.24, .48, -.03] },
   payment:   { ...blue, wide: [4.6, 0, 0, .86], tall: [0, 2.7, 0, .48], rot: [-.2, -.5, .1] },
@@ -133,9 +133,10 @@ function frame(now) {
   const calm = still ? 0 : 1, px = clamp(ptr[0], -1, 1) * (ptrTo[0] < 5 ? 1 : 0), py = clamp(ptr[1], -1, 1) * (ptrTo[0] < 5 ? 1 : 0);
   rot[0] += (Math.sin(t * .35) * .03 - py * .07) * calm; rot[1] += (Math.sin(t * .27) * .05 + px * .1) * calm;
   if (tall) { const k = clamp(innerWidth / innerHeight / .46, .8, 1.5); p[3] *= k; rot[1] *= .6; }
-  const chaos = still ? 0 : 1 - clamp((t - .35) / 2.1), lights = ease(clamp((t - 1.1) / 1.1));
+  const chaos = 0, lights = 1;   // open straight on the settled blue scene: no grey flying-cube intro
   const q = ease(clamp((m - .38) / .24)), C = (a, b) => a.map((v, k) => mix(v, b[k], q));   // colours cut quickly so they never go muddy
   const bg = ground = still ? C(A.bg, B.bg) : NIGHT.map((v, k) => mix(v, C(A.bg, B.bg)[k], lights));   // lights come on as it locks together
+  if (!cv.classList.contains('ready')) requestAnimationFrame(() => cv.classList.add('ready'));
   wall.draw({ a: Wall.names.indexOf(pic(A)), b: Wall.names.indexOf(pic(B)), mix: m, rot, off: [p[0] * fit, p[1], p[2]], scale: p[3] * Math.min(1, fit * 1.04), bg, low: C(A.low, B.low), high: C(A.high, B.high), hot: C(A.hot, B.hot), ptr, chaos: chaos * 1.02, pulse, vel: vel * calm, time: still ? 0 : t, calm });
 }
 const pic = s => s.name === 'yes' && lang === 'es' ? 'si' : s.name;
