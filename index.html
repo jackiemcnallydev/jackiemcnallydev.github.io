@@ -46,7 +46,14 @@ header.ink{color:var(--night)}header.ink :focus-visible{outline-color:var(--nigh
 header .me{font:850 21px Anybody,sans-serif;font-stretch:112%;text-decoration:none;margin-right:auto;white-space:nowrap}
 header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:600;padding:10px 0}header nav a:hover{text-decoration:underline}
 #lang{background:none;border:0;color:inherit;font:600 17px "Instrument Sans",sans-serif;cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:.22em}
-@media(max-width:760px){html{scroll-padding-top:104px}header{flex-wrap:wrap;gap:0 24px;padding-top:8px;padding-bottom:4px}header .me{font-size:19px;padding:9px 0}header nav{order:3;width:100%;gap:26px}header nav a:first-child{display:none}header nav a{padding:9px 0}}@media(min-width:901px) and (max-width:1240px){#top>p{max-width:34ch!important}}
+#menu{display:none;background:none;border:0;color:inherit;font:600 17px "Instrument Sans",sans-serif;cursor:pointer;min-height:44px;padding:0 0 0 4px}
+@media(max-width:760px){header{gap:20px;padding-block:8px}header .me{font-size:19px}#menu{display:block}#lang{font-size:0}#lang::after{content:attr(data-short);font-size:17px}
+header nav{position:absolute;z-index:-1;top:0;left:0;width:100%;height:100vh;height:100dvh;box-sizing:border-box;overflow:auto;flex-direction:column;justify-content:center;gap:4px;padding:84px var(--pad) 48px;background:var(--night);color:#fff;visibility:hidden;opacity:0;transition:opacity .22s,visibility .22s}
+header nav a{font:850 clamp(34px,11vw,52px)/1.1 Anybody,sans-serif;font-stretch:112%;letter-spacing:-.01em;padding:11px 0}
+header.open{color:#fff!important;background:none!important;transform:none!important}header.open nav{visibility:visible;opacity:1}header.open :focus-visible{outline-color:#fff!important}
+html.menu{overflow:hidden}}
+@media(max-width:760px) and (max-height:430px){header nav{justify-content:flex-start;padding-top:64px;gap:0}header nav a{font-size:28px;padding:7px 0}}
+@media(min-width:901px) and (max-width:1240px){#top>p{max-width:34ch!important}}
 #top{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:96px var(--pad) 40px}
 h1{font-size:clamp(42px,5.2vw,104px);font-weight:900;font-stretch:112%;line-height:.94}
 h1 .ln{display:block;white-space:nowrap}h1 .ln i{font-style:normal;display:inline-block}
@@ -62,13 +69,14 @@ h1 .ln{display:block;white-space:nowrap}h1 .ln i{font-style:normal;display:inlin
 <canvas id="wall" aria-hidden="true"></canvas>
 <header id="bar">
   <a class="me" href="#top">Jackie McNally</a>
-  <nav aria-label="Main">
+  <nav id="nav" aria-label="Main">
     <a href="#build" data-es="Qué construyo">What I build</a>
     <a href="#work" data-es="Trabajo">Work</a>
     <a href="#about" data-es="Sobre mí">About</a>
     <a href="#start" data-es="Contacto">Contact</a>
   </nav>
-  <button id="lang" lang="es" aria-label="Ver en español">Español</button>
+  <button id="lang" lang="es" data-short="ES" aria-label="Ver en español">Español</button>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main>
@@ -254,6 +262,6 @@ footer.end .loc{margin-right:auto}
 
 <script src="face.js"></script>
 <script src="wall.js"></script>
-<script src="main.js"></script>
+<script src="main.js?v=20261228"></script>
 </body>
 </html>

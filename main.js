@@ -26,6 +26,19 @@ const NIGHT = hex('#07071f');
 /* ---------- language ---------- */
 const LINES = { en: ['I build the', 'system your', 'business', 'runs on'], es: ['Construyo', 'el sistema', 'con el que', 'funciona', 'tu negocio'] };
 let lang = 'en', letters = [];
+const menuBtn = $('#menu'), menuOpen = () => menuBtn.getAttribute('aria-expanded') === 'true';
+const menuLabel = () => { menuBtn.textContent = menuOpen() ? (lang === 'en' ? 'Close' : 'Cerrar') : (lang === 'en' ? 'Menu' : 'Menú'); };
+const setMenu = on => {
+  if (on === menuOpen()) return;
+  menuBtn.setAttribute('aria-expanded', on); menuLabel();
+  $('#bar').classList.toggle('open', on); document.documentElement.classList.toggle('menu', on);
+  $$('main,footer.end').forEach(e => { e.inert = on; });
+};
+menuBtn.onclick = () => setMenu(!menuOpen());
+$$('#nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+$('#bar .me').addEventListener('click', () => setMenu(false));
+addEventListener('keydown', e => { if (e.key === 'Escape' && menuOpen()) { setMenu(false); menuBtn.focus(); } });
+matchMedia('(min-width:761px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 const setLang = l => {
   lang = l; document.documentElement.lang = l;
   $$('[data-es]').forEach(e => { e.dataset.en ??= e.textContent; e.textContent = e.dataset[l]; });
@@ -35,7 +48,7 @@ const setLang = l => {
     const row = [...t].map(c => { const i = document.createElement('i'); i.textContent = c === ' ' ? '\u00a0' : c; ln.append(i); return i; });
     h.append(ln); return row;
   });
-  const b = $('#lang'); b.textContent = l === 'en' ? 'Español' : 'English'; b.lang = l === 'en' ? 'es' : 'en';
+  const b = $('#lang'); b.textContent = l === 'en' ? 'Español' : 'English'; b.lang = l === 'en' ? 'es' : 'en'; b.dataset.short = l === 'en' ? 'ES' : 'EN'; menuLabel();
   b.setAttribute('aria-label', l === 'en' ? 'Ver en español' : 'View in English');
   $('#out').textContent = '';
 };
